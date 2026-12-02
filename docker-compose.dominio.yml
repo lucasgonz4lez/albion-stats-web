@@ -1,0 +1,7 @@
+# Túnel con nombre de Cloudflare para albion-stats.com (dirección fija). Se usa en lugar del túnel rápido de
+# docker-compose.yml: tools/activar-dominio.sh lo copia al portátil como docker-compose.override.yml.
+# El token va en .env del portátil (TUNNEL_TOKEN=…, permisos 600), nunca en git.
+services:
+  tunnel:
+    command: tunnel --no-autoupdate run
+    env_file: .env
