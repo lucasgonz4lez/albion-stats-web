@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Albion Stats · Tools to make silver in Albion Online</title>
+  <meta name="description" content="Albion Stats works out refining, crafting, cooking and alchemy with current prices, builds step-by-step buy-order routines and reads the market and combat from your game. Desktop app for Windows and Linux; its interface is in Spanish.">
+  <meta name="theme-color" content="#17191c">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Albion Stats · Tools for Albion Online">
+  <meta property="og:description" content="Refining, crafting, cooking and alchemy with current prices, step-by-step routines, market and damage meter. App in Spanish.">
+  <meta property="og:image" content="https://albion-stats.pages.dev/img/compartir.jpg">
+  <meta property="og:url" content="https://albion-stats.pages.dev/en/">
+  <link rel="canonical" href="https://albion-stats.pages.dev/en/">
+  <link rel="alternate" hreflang="es" href="https://albion-stats.pages.dev/">
+  <link rel="alternate" hreflang="en" href="https://albion-stats.pages.dev/en/">
+  <link rel="alternate" hreflang="pt" href="https://albion-stats.pages.dev/pt/">
+  <link rel="alternate" hreflang="x-default" href="https://albion-stats.pages.dev/">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:locale:alternate" content="es_ES">
+  <meta property="og:locale:alternate" content="pt_BR">
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"SoftwareApplication","name":"Albion Stats","url":"https://albion-stats.pages.dev/en/","applicationCategory":"GameApplication","operatingSystem":"Windows, Linux","inLanguage":"en","image":"https://albion-stats.pages.dev/img/compartir.jpg","description":"Tools for Albion Online: refining, crafting, cooking and alchemy with current prices, step-by-step buy-order routines, market and damage meter. The app's interface is in Spanish."}
+  </script>
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="/icon.svg" type="image/svg+xml">
+  <link rel="preload" href="/fonts/manrope-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap top-in">
+    <a class="brand" href="#inicio" aria-label="Albion Stats, home"><img src="/icon.svg" alt="" width="30" height="30"><span>Albion Stats</span></a>
+    <nav class="nav" aria-label="Sections">
+      <a href="#produccion">Production</a>
+      <a href="#plan">Plan</a>
+      <a href="#mercado">Market</a>
+      <a href="#combate">Combat</a>
+      <a href="#como-funciona">How it works</a>
+      <a href="#preguntas">FAQ</a>
+    </nav>
+    <nav class="langs" aria-label="Language">
+      <a href="/?lang=es" lang="es" hreflang="es" title="Español">ES</a>
+      <a href="/?lang=en" lang="en" hreflang="en" title="English" aria-current="page">EN</a>
+      <a href="/?lang=pt" lang="pt-BR" hreflang="pt" title="Português">PT</a>
+    </nav>
+    <a class="btn btn-small" href="#conseguirla">How to get it</a>
+  </div>
+</header>
+
+<main id="inicio">
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="wrap hero-in">
+      <div class="hero-text">
+        <p class="eyebrow">Albion Stats · for Albion Online</p>
+        <h1>Make silver in Albion with data, <span class="gold">not guesswork</span>.</h1>
+        <p class="lead">Albion Stats works out refining, crafting, cooking and alchemy with current prices, builds you <b>step-by-step buy-order routines</b> and reads the market and combat from your game. All in one window, on your PC.</p>
+        <ul class="pills" aria-label="In short">
+          <li>Windows and Linux</li>
+          <li>Europe, Americas and Asia</li>
+          <li>Updates itself</li>
+          <li>App in Spanish</li>
+        </ul>
+        <div class="cta">
+          <a class="btn" href="#plan">See how it's used</a>
+          <a class="btn btn-ghost" href="#conseguirla">How to get it</a>
+        </div>
+      </div>
+      <figure class="shot hero-shot">
+        <a href="/img/plan-rutinas.webp" data-zoom><img src="/img/plan-rutinas.webp" width="1440" height="900" alt="Plan › Routines: a T4.1 Planks routine with its buy order in Thetford, refining in Fort Sterling and what each plank costs you" fetchpriority="high"></a>
+        <figcaption>A routine in the Plan: buy order for wood in Thetford, refine in Fort Sterling, and each plank costs you 252 (they sell for 323 on the market).</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- Overview -->
+  <section class="band">
+    <div class="wrap">
+      <h2 class="center">Everything you do in Albion, in one place</h2>
+      <div class="grid6">
+        <a class="tile" href="#inicio-app"><b>Home</b><span>A summary of your routines and hourly alerts: when one gets better, worse or stops making a profit.</span></a>
+        <a class="tile" href="#produccion"><b>Production</b><span>Refining, crafting, cooking and alchemy. A calculator for one recipe and an optimizer that finds the best routes.</span></a>
+        <a class="tile" href="#plan"><b>Plan</b><span>Buy → craft → sell routines, step by step, with the real cost of what you have already made.</span></a>
+        <a class="tile" href="#mercado"><b>Market</b><span>Prices per item, flipping to the Black Market, Tab check for your bank and opportunities it finds on its own.</span></a>
+        <a class="tile" href="#combate"><b>Combat</b><span>Damage meter for your party and fame per hour for your character, read from the game while you play.</span></a>
+        <a class="tile" href="#personaje"><b>Character</b><span>Your specializations: each recipe's focus uses your level, not an average.</span></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Production -->
+  <section class="feature" id="produccion">
+    <div class="wrap">
+      <header class="feature-head">
+        <p class="eyebrow">Production</p>
+        <h2>The optimizer searches, the calculator gives you the shopping list</h2>
+        <p class="lead">Refining, Crafting, Cooking and Alchemy all work the same way: press <b>Search</b> and the optimizer tries thousands of routes (where to buy, where to craft and where to sell) with current prices, the city bonus and the daily bonus. Click one and it opens in the calculator.</p>
+      </header>
+
+      <div class="two">
+        <figure class="shot">
+          <a href="/img/refinado-opt.webp" data-zoom><img src="/img/refinado-opt.webp" loading="lazy" width="1440" height="900" alt="Refining optimizer with the 50 best routes: what to refine, route, maximum buy price, units, investment, profit and margin"></a>
+          <figcaption><b>1.</b> The refining optimizer tries 2,793 routes and shows the best ones, with the maximum buy price for each material and how old each price is.</figcaption>
+        </figure>
+        <figure class="shot">
+          <a href="/img/refinado-calc.webp" data-zoom><img src="/img/refinado-calc.webp" loading="lazy" width="1440" height="900" alt="Refining calculator: T4 Leather buying in Thetford, refining in Martlock and selling in Caerleon, with net profit, margin and materials to buy"></a>
+          <figcaption><b>2.</b> One click and the calculator breaks it down: income, fees, resource return (36.7% with the Martlock bonus) and how much of each thing to buy.</figcaption>
+        </figure>
+      </div>
+
+      <div class="example">
+        <h3>Example</h3>
+        <p>Refining optimizer, Europe server, 2 December 2026. The best route with 1,000,000 silver was <b>T4 Leather</b>: buy the hide in Thetford, refine in Martlock (city bonus +40% for leather) and sell in Caerleon. It came to <b>3,040 leather</b> with <b>716,842 net profit</b> (71.7% margin), after the market tax and the station fee.</p>
+        <p class="muted small">Prices change all the time: this is a snapshot of that moment, not a promise.</p>
+      </div>
+
+      <div class="three">
+        <figure class="shot">
+          <a href="/img/fabricacion-opt.webp" data-zoom><img src="/img/fabricacion-opt.webp" loading="lazy" width="1440" height="900" alt="Crafting optimizer with routes to the Black Market and the daily bonus"></a>
+          <figcaption><b>Crafting.</b> Weapons, armor and off-hands, including selling to the Black Market. It flags the daily bonus when there is one.</figcaption>
+        </figure>
+        <figure class="shot">
+          <a href="/img/cocina-opt.webp" data-zoom><img src="/img/cocina-opt.webp" loading="lazy" width="1440" height="900" alt="Cooking optimizer with meals, ingredients, units and profit"></a>
+          <figcaption><b>Cooking and Alchemy.</b> Meals, fish sauces and potions, with the same optimizer and its calculator.</figcaption>
+        </figure>
+        <figure class="shot" id="personaje">
+          <a href="/img/especializaciones.webp" data-zoom><img src="/img/especializaciones.webp" loading="lazy" width="1440" height="900" alt="Refining specializations by tier and focus per refine with your profile"></a>
+          <figcaption><b>Specializations.</b> Enter your level in each branch and each recipe's focus is worked out with it.</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- Plan -->
+  <section class="feature alt" id="plan">
+    <div class="wrap">
+      <header class="feature-head">
+        <p class="eyebrow">Plan</p>
+        <h2>Routines you repeat every day, like an assembly line</h2>
+        <p class="lead">A routine is what you do over and over: place buy orders, craft in another city, then keep or sell. Albion Stats tells you which routines really made a profit in the price history, what price to put on each order and what to do next with what you make.</p>
+      </header>
+
+      <ol class="steps">
+        <li>
+          <div class="step-text">
+            <h3>Suggestions</h3>
+            <p>The routes that make a profit with buy orders today, sorted by how <b>reliable</b> their profit was over the last 30 days: how many days it made money and the least it made on 3 days out of 4. One run never makes more than that product sells in the days you choose.</p>
+            <p class="small muted">In the screenshot: T6.1 Metal Bars, buying in Brecilien and refining in Thetford, made a profit on <b>17 out of 17 days</b>.</p>
+          </div>
+          <figure class="shot"><a href="/img/plan-sugerencias.webp" data-zoom><img src="/img/plan-sugerencias.webp" loading="lazy" width="1440" height="900" alt="Refining routine suggestions with today's profit, days with profit and the profit on 3 days out of 4"></a></figure>
+        </li>
+        <li>
+          <div class="step-text">
+            <h3>Your routine, step by step</h3>
+            <p>Each step in three boxes: <b>what goes in</b> (your buy order and how far you can raise it without losing), <b>what you do</b> (recipes, city and what each unit costs you) and <b>what comes out</b>.</p>
+            <p class="small muted">T4.1 Planks: an order for 10,040 wood in Thetford at 103 (141 at most to break even), refine in Fort Sterling and each plank costs you 252.</p>
+          </div>
+          <figure class="shot"><a href="/img/plan-rutinas.webp" data-zoom><img src="/img/plan-rutinas.webp" loading="lazy" width="1440" height="900" alt="T4.1 Planks routine card: buy order, refining and what you keep"></a></figure>
+        </li>
+        <li>
+          <div class="step-text">
+            <h3>+ Step 2: what to do with the output</h3>
+            <p>When you open it, the app already knows what can be done with your material (refine it to a higher tier or craft with it) and sorts it by price history. Step 2 counts your planks <b>at what they cost you</b>, not at market price.</p>
+            <p class="small muted">With the T4.1 Planks there were 93 options. Adding T5.1 Planks as step 2, the whole routine made a profit on 26 out of 27 days.</p>
+          </div>
+          <figure class="shot"><a href="/img/plan-paso2.webp" data-zoom><img src="/img/plan-paso2.webp" loading="lazy" width="1440" height="900" alt="Options for step 2 with T4.1 Planks: higher-tier refining and crafting, with days with profit and sales per day"></a></figure>
+        </li>
+        <li>
+          <div class="step-text">
+            <h3>The chain, put together</h3>
+            <p>A tab per step and an × to remove them. When a step crafts items, it is the last one: after that you only sell. <b>Summary</b> holds the price history, the tables and your finished runs, with the real profit next to the expected one.</p>
+            <p class="small muted">The planks from step 1 cost you 252; buying them now would cost 309.</p>
+          </div>
+          <figure class="shot"><a href="/img/plan-paso2-tarjeta.webp" data-zoom><img src="/img/plan-paso2-tarjeta.webp" loading="lazy" width="1440" height="900" alt="Routine with step 1 and step 2: the planks from the previous step at their real cost and the refine to T5.1 Planks"></a></figure>
+        </li>
+        <li>
+          <div class="step-text">
+            <h3>Combine routines</h3>
+            <p>If one routine leaves you wood in one city and another leaves metal bars in another, <b>Combine</b> tells you what you can craft by putting them together, with your materials at what they cost you, and how much you make compared with selling those materials as they are.</p>
+            <p class="small muted">With 7,931 T4.1 Planks and 347 T6.1 Metal Bars from two routines there were 422 possible items.</p>
+          </div>
+          <figure class="shot"><a href="/img/plan-combinar.webp" data-zoom><img src="/img/plan-combinar.webp" loading="lazy" width="1440" height="900" alt="Combine routines: what to craft with the planks and metal bars left over from your routines"></a></figure>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- Home -->
+  <section class="feature" id="inicio-app">
+    <div class="wrap two-text">
+      <div>
+        <p class="eyebrow">Home</p>
+        <h2>It tells you when a routine changes</h2>
+        <p class="lead">The app opens on Home: your routines, what you would make per run right now, the runs in progress, the real profit of the week and the current opportunities.</p>
+        <p>Every hour it takes a snapshot of each routine and compares it with the previous one. If one gets better or worse (by at least 10,000 silver and 10%), stops making a profit, starts again or is missing a price, you get an alert.</p>
+      </div>
+      <figure class="shot"><a href="/img/inicio.webp" data-zoom><img src="/img/inicio.webp" loading="lazy" width="1440" height="900" alt="Home: your routines, profit per run now, runs in progress, opportunities and the game client status"></a></figure>
+    </div>
+  </section>
+
+  <!-- Market -->
+  <section class="feature alt" id="mercado">
+    <div class="wrap">
+      <header class="feature-head">
+        <p class="eyebrow">Market</p>
+        <h2>What everything is worth, in every city</h2>
+        <p class="lead">Prices from the community API and, if you have the game's data client running, what you see on the in-game market as you see it: the orders with their quantity and the price history.</p>
+      </header>
+      <div class="three">
+        <figure class="shot">
+          <a href="/img/precios.webp" data-zoom><img src="/img/precios.webp" loading="lazy" width="1440" height="900" alt="Prices per item: T4 Pine Planks with estimated value, sales per day, cheapest sell order and highest buy order in each market"></a>
+          <figcaption><b>Prices per item.</b> Estimated value, daily sales, the cheapest sell order and the highest buy order in each market. 356,259 T4 Pine Planks were sold per day across all markets.</figcaption>
+        </figure>
+        <figure class="shot">
+          <a href="/img/flipeo.webp" data-zoom><img src="/img/flipeo.webp" loading="lazy" width="1440" height="900" alt="Flipping: cards with the most profitable flip, the best margin and the best seller, and the table with all of them"></a>
+          <figcaption><b>Flipping.</b> Buy in a city and sell instantly to the Black Market. At the top, the best of each kind (most profit, best margin, best seller, without leaving Caerleon); it warns you if you cross a red zone.</figcaption>
+        </figure>
+        <figure class="shot">
+          <a href="/img/oportunidades-panel.webp" data-zoom><img src="/img/oportunidades-panel.webp" loading="lazy" width="545" height="762" alt="Opportunities panel: craft or refine with profit per unit and what to check in the game"></a>
+          <figcaption><b>Opportunities.</b> Every 5 minutes it looks for the price gaps with the biggest margin on its own, and tells you what to check in the game if a price is old.</figcaption>
+        </figure>
+      </div>
+      <div class="example">
+        <h3>Tab check</h3>
+        <p>Open a tab of your bank (or your guild's) in the game and the app compares each item with the Black Market buy orders: what is worth selling right away, how much you make over the estimated value and whether the tab is easy or hard to sell.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Combat -->
+  <section class="feature" id="combate">
+    <div class="wrap two-text">
+      <div>
+        <p class="eyebrow">Combat</p>
+        <h2>Damage meter and fame per hour</h2>
+        <p class="lead">While you play, the app reads combat from the game's network traffic.</p>
+        <ul class="ticks">
+          <li><b>Damage meter:</b> damage, DPS, healing and damage taken, for you and your party. Click a player to see their breakdown by ability. You can count only damage against players.</li>
+          <li><b>Fame per hour:</b> the fame your character earns, per hour and over the last 10 minutes, with premium and bonuses included.</li>
+        </ul>
+        <p class="small muted">Read-only: it doesn't touch the game or send anything to the internet.</p>
+      </div>
+      <div class="note-card">
+        <p class="eyebrow">What the meter shows</p>
+        <ul class="cols">
+          <li>Damage</li><li>DPS</li><li>% of damage</li><li>Healing</li><li>HPS</li><li>Damage taken</li>
+        </ul>
+        <p class="small muted">Per player in your party, for the last fight or the whole session, with the breakdown by ability.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- How it works -->
+  <section class="band" id="como-funciona">
+    <div class="wrap">
+      <h2 class="center">How it works</h2>
+      <div class="grid3">
+        <div class="how">
+          <span class="num">1</span>
+          <h3>Community prices</h3>
+          <p>Prices and price history come from the <a href="https://www.albion-online-data.com/" rel="noopener">Albion Online Data Project</a>, the database the players themselves fill. The app requests them on its own and respects its rate limit.</p>
+        </div>
+        <div class="how">
+          <span class="num">2</span>
+          <h3>What you see in the game</h3>
+          <p>With that project's data client (included), whatever you open on the in-game market arrives right away: orders with their quantity and price history. So you know whether a price is still there.</p>
+        </div>
+        <div class="how">
+          <span class="num">3</span>
+          <h3>All on your PC</h3>
+          <p>The app runs on your computer and keeps your routines and settings there. No accounts, no sign-up. Recipes and city bonuses come from the game's own data.</p>
+        </div>
+      </div>
+
+      <h3 class="center sub">What makes it different</h3>
+      <ul class="diff">
+        <li><b>Fully in Spanish</b>: menus, help and item names.</li>
+        <li><b>Production, plan, market and combat together</b>: what you see on the in-game market feeds your calculations right away.</li>
+        <li><b>Step-by-step routines with real cost</b>: it counts your materials at what they cost you and tells you how far to raise each buy order.</li>
+        <li><b>Price history, not just today's price</b>: how many days it would have made a profit, and the least it would have made.</li>
+        <li><b>The daily bonus and each city's bonus</b>, automatically.</li>
+        <li><b>Nothing made up</b>: if a price or a piece of data is missing, it says so instead of guessing.</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- How to get it -->
+  <section class="feature" id="conseguirla">
+    <div class="wrap">
+      <div class="get">
+        <div>
+          <p class="eyebrow">How to get it</p>
+          <h2>An installer in your name</h2>
+          <p class="lead">Albion Stats isn't downloaded from this page. Every installer is personal: it is made in your name and, once installed, it updates itself.</p>
+          <p>If you're interested, ask whoever sent you this page. Keep in mind the app is in Spanish.</p>
+        </div>
+        <div class="platforms">
+          <div class="platform">
+            <h3>Windows</h3>
+            <p>Installer for 64-bit Windows. It installs the game's data client and its link with the app; if you don't have Npcap (the client needs it), it downloads it from its official website.</p>
+          </div>
+          <div class="platform">
+            <h3>Linux (Omarchy)</h3>
+            <p>A single file that installs under your user: the app, the data client and the combat reader, with its icon in the app launcher.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="band" id="preguntas">
+    <div class="wrap narrow">
+      <h2 class="center">FAQ</h2>
+      <details>
+        <summary>Is it an official Albion Online tool?</summary>
+        <p>No. Albion Stats is an independent project, with no connection to Sandbox Interactive GmbH.</p>
+      </details>
+      <details>
+        <summary>Does it guarantee profit?</summary>
+        <p>No. It calculates with published prices and their history, which change every day, and other players compete for the same orders. That's why it shows how many days a route would have made a profit, the least it would have made, and how old each price is.</p>
+      </details>
+      <details>
+        <summary>Where do the prices come from?</summary>
+        <p>From the Albion Online Data Project API and, if you have the data client running, from what you see on the in-game market. Every price shows how old it is.</p>
+      </details>
+      <details>
+        <summary>Which servers does it support?</summary>
+        <p>Europe, Americas and Asia. You switch at the top, in the header.</p>
+      </details>
+      <details>
+        <summary>Do I need the game open?</summary>
+        <p>Not for calculating: prices come from the API. The game is needed for the damage meter, fame per hour, Tab check and to get the orders you see on the market right away.</p>
+      </details>
+      <details>
+        <summary>Where are my routines stored?</summary>
+        <p>On your computer. There is no account and no server of ours storing anything of yours.</p>
+      </details>
+      <details>
+        <summary>What language is it in?</summary>
+        <p>Only Spanish: menus, help and item names. The screenshots on this page show it as it is.</p>
+      </details>
+    </div>
+  </section>
+
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-in">
+    <div class="brand"><img src="/icon.svg" alt="" width="24" height="24"><span>Albion Stats</span></div>
+    <p class="small muted">Albion Stats is not affiliated with Albion Online or Sandbox Interactive GmbH. Albion Online is a trademark of Sandbox Interactive GmbH. Prices: <a href="https://www.albion-online-data.com/" rel="noopener">Albion Online Data Project</a>. The screenshots show the app (in Spanish) with real data from the Europe server on 2 December 2026.</p>
+  </div>
+</footer>
+
+<dialog class="zoom" id="zoom" aria-label="Enlarged screenshot">
+  <button type="button" class="zoom-x" aria-label="Close">×</button>
+  <img alt="">
+</dialog>
+<script src="/site.js" defer></script>
+</body>
+</html>

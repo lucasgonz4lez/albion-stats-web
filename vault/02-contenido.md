@@ -31,4 +31,4 @@ Orden de las secciones (anclas entre paréntesis):
 - Combinar: 7.931 Tablones T4.1 + 347 Lingotes T6.1 → 422 cosas posibles.
 - Precios: Tablas de pino T4, 356.259 vendidas al día entre todos los mercados.
 
-Si se rehacen las capturas, hay que cambiar estos números en `index.html` (pies de foto, recuadros y pasos) y la fecha del pie.
+Si se rehacen las capturas, hay que cambiar estos números en `index.html`, `en/index.html` y `pt/index.html` (pies de foto, recuadros y pasos; cada idioma con su formato de números, [[08-idiomas]]) y la fecha del pie.

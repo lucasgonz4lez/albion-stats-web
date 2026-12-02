@@ -2,7 +2,7 @@
 
 Página pública que presenta **Albion Stats** (la app de `~/Work/albion-calculator`): qué hace, capturas reales y ejemplos de uso. La pidió el usuario el 2026-12-02: «Haz una página pública, hostéala en el portátil donde tengo también un bot de Discord, en su propio docker, quiero que tenga información acerca de la aplicación de albion stats, comprueba otras webs con el mismo producto o parecido, pon imágenes de la aplicación y sus ejemplos de uso».
 
-El mismo día, al querer una dirección fija sin pagar un dominio, eligió pasarla a **Cloudflare Pages** ([[04-despliegue]]).
+El mismo día, al querer una dirección fija sin pagar un dominio, eligió pasarla a **Cloudflare Pages** ([[04-despliegue]]). Desde el 2026-12-03 está en español, inglés y portugués, según el idioma del visitante ([[08-idiomas]]).
 
 Lee esto antes de cambiar nada.
 
@@ -15,6 +15,7 @@ Lee esto antes de cambiar nada.
 | [[05-competencia]] | Webs parecidas que se revisaron y qué se copió de ellas |
 | [[06-pendientes]] | Lo que falta o hay que decidir |
 | [[07-buscadores]] | Google: robots, sitemap, datos estructurados y Search Console |
+| [[08-idiomas]] | Español, inglés y portugués: cómo se elige el idioma y cómo mantener las tres |
 
 **Enlaces rápidos**
 - Código: `~/Work/albion-stats-web` (repo git local, sin remoto).

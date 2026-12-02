@@ -12,7 +12,8 @@ Por qué (el usuario eligió entre opciones, 2026-12-02): quería `albionstats.c
 cd ~/Work/albion-stats-web
 bash tools/publicar-pages.sh
 ```
-- Sube `site/` entera con wrangler (versión fija 4.170.0, por `npx`). Usa la sesión de Cloudflare de este PC (`~/.config/.wrangler`); si caduca, el usuario vuelve a ejecutar `npx wrangler@4 login` (abre el navegador).
+- Antes comprueba que las tres versiones de idioma coinciden (`tools/comprobar-idiomas.py`). Con `RAMA=prueba` sube una copia de prueba en vez de la de verdad ([[08-idiomas]]).
+- Sube `site/` entera y `functions/` (el idioma de la portada) con wrangler (versión fija 4.170.0, por `npx`). Usa la sesión de Cloudflare de este PC (`~/.config/.wrangler`); si caduca, el usuario vuelve a ejecutar `npx wrangler@4 login` (abre el navegador).
 - Cada publicación tiene además su propia dirección (`https://<id>.albion-stats.pages.dev`); la de producción es `albion-stats.pages.dev`.
 - El proyecto se creó con `wrangler pages project create albion-stats --production-branch main --force`. **Ojo:** wrangler 4.170 intenta convertir los proyectos nuevos de Pages en un Worker (dirección `…workers.dev`, con el subdominio de la cuenta) y fallaba; `--force` solo hizo falta al crearlo. No lo pongas en `pages deploy`.
 

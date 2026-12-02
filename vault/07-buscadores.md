@@ -6,7 +6,7 @@ El usuario preguntó el 2026-12-02 cómo hacer que la web salga en Google al bus
 
 ## Hecho en la web
 - `site/robots.txt`: deja pasar a todos los buscadores y dice dónde está el mapa del sitio.
-- `site/sitemap.xml`: una sola dirección (la portada). Si se añaden páginas o cambia mucho el contenido, añádelas y cambia `lastmod`.
+- `site/sitemap.xml`: las tres versiones de idioma con sus `hreflang` ([[08-idiomas]]). Si se añaden páginas o cambia mucho el contenido, añádelas y cambia `lastmod`.
 - En `index.html`, datos estructurados (JSON-LD): `WebSite` con `name: "Albion Stats"` (para que Google enseñe ese nombre de sitio en los resultados) y `SoftwareApplication` (qué es, Windows y Linux, en español). **Sin valoraciones ni precio**: no hay datos reales. La CSP no lo bloquea: el navegador no ejecuta ese bloque.
 - El texto encima del titular dice «Albion Stats · para Albion Online, en español», para que el nombre salga en la página y no solo en el título.
 - Las publicaciones de prueba (`<id>.albion-stats.pages.dev`) ya llevan `X-Robots-Tag: noindex` de Cloudflare: no compiten con la buena. Además `canonical` apunta a `https://albion-stats.pages.dev/`.
