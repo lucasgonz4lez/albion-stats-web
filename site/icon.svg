@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ead08f"/><stop offset="1" stop-color="#a8823c"/>
+    </linearGradient>
+  </defs>
+  <!-- Rombo de brújula (latón) con un gráfico de barras (verdín) y la línea de tendencia (pergamino) -->
+  <path d="M32 3 61 32 32 61 3 32z" fill="#111a1e" stroke="url(#g)" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M32 11v6M32 47v6M11 32h6M47 32h6" stroke="#d4ad62" stroke-width="2" stroke-linecap="round" opacity=".7"/>
+  <rect x="21" y="34" width="6" height="10" rx="1" fill="#4fc9b8" opacity=".55"/>
+  <rect x="29" y="28" width="6" height="16" rx="1" fill="#4fc9b8" opacity=".8"/>
+  <rect x="37" y="22" width="6" height="22" rx="1" fill="#4fc9b8"/>
+  <path d="M19 29l8-6 6 4 11-9" fill="none" stroke="#ebe4d3" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

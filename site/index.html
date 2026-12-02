@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Albion Stats · Herramientas para ganar plata en Albion Online</title>
+  <meta name="description" content="Albion Stats calcula refinado, fabricación, cocina y alquimia con los precios de ahora, monta rutinas de órdenes de compra paso a paso y lee el mercado y el combate de tu juego. En español, en tu PC.">
+  <meta name="theme-color" content="#17191c">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Albion Stats · Herramientas para Albion Online">
+  <meta property="og:description" content="Refinado, fabricación, cocina y alquimia con precios de ahora, rutinas paso a paso, mercado y medidor de daño. En español.">
+  <meta property="og:image" content="img/compartir.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="preload" href="fonts/manrope-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap top-in">
+    <a class="brand" href="#inicio" aria-label="Albion Stats, inicio"><img src="icon.svg" alt="" width="30" height="30"><span>Albion Stats</span></a>
+    <nav class="nav" aria-label="Secciones">
+      <a href="#produccion">Producción</a>
+      <a href="#plan">Plan</a>
+      <a href="#mercado">Mercado</a>
+      <a href="#combate">Combate</a>
+      <a href="#como-funciona">Cómo funciona</a>
+      <a href="#preguntas">Preguntas</a>
+    </nav>
+    <a class="btn btn-small" href="#conseguirla">Cómo conseguirla</a>
+  </div>
+</header>
+
+<main id="inicio">
+
+  <!-- Portada -->
+  <section class="hero">
+    <div class="wrap hero-in">
+      <div class="hero-text">
+        <p class="eyebrow">Para Albion Online · en español</p>
+        <h1>Gana plata en Albion con datos, <span class="gold">no a ojo</span>.</h1>
+        <p class="lead">Albion Stats calcula refinado, fabricación, cocina y alquimia con los precios de ahora, te monta <b>rutinas de órdenes de compra paso a paso</b> y lee el mercado y el combate de tu juego. Todo en una ventana, en tu PC.</p>
+        <ul class="pills" aria-label="En resumen">
+          <li>Windows y Linux</li>
+          <li>Europa, América y Asia</li>
+          <li>Se actualiza sola</li>
+          <li>Sin cuentas</li>
+        </ul>
+        <div class="cta">
+          <a class="btn" href="#plan">Ver cómo se usa</a>
+          <a class="btn btn-ghost" href="#conseguirla">Cómo conseguirla</a>
+        </div>
+      </div>
+      <figure class="shot hero-shot">
+        <a href="img/plan-rutinas.webp" data-zoom><img src="img/plan-rutinas.webp" width="1440" height="900" alt="Plan › Rutinas: una rutina de Tablones T4.1 con su orden de compra en Thetford, el refinado en Fort Sterling y lo que te sale cada tablón" fetchpriority="high"></a>
+        <figcaption>Una rutina en el Plan: orden de compra de madera en Thetford, refinas en Fort Sterling y te sale cada tablón a 252 (en el mercado valen 323).</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- Resumen de secciones -->
+  <section class="band">
+    <div class="wrap">
+      <h2 class="center">Todo lo que haces en Albion, en un sitio</h2>
+      <div class="grid6">
+        <a class="tile" href="#inicio-app"><b>Inicio</b><span>Resumen de tus rutinas y avisos cada hora: si una mejora, empeora o deja de dar beneficio.</span></a>
+        <a class="tile" href="#produccion"><b>Producción</b><span>Refinado, fabricación, cocina y alquimia. Calculadora de una receta y optimizador que busca las mejores rutas.</span></a>
+        <a class="tile" href="#plan"><b>Plan</b><span>Rutinas de compra → fabrica → vende, por pasos, con el coste real de lo que ya has fabricado.</span></a>
+        <a class="tile" href="#mercado"><b>Mercado</b><span>Precios por objeto, flipeo al Mercado Negro, Tab check de tu banco y oportunidades que se buscan solas.</span></a>
+        <a class="tile" href="#combate"><b>Combate</b><span>Medidor de daño de tu party y fama por hora de tu personaje, leídos del juego mientras juegas.</span></a>
+        <a class="tile" href="#personaje"><b>Personaje</b><span>Tus especializaciones: el foco de cada receta sale con tu nivel, no con una media.</span></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Producción -->
+  <section class="feature" id="produccion">
+    <div class="wrap">
+      <header class="feature-head">
+        <p class="eyebrow">Producción</p>
+        <h2>El optimizador busca, la calculadora te da la lista de la compra</h2>
+        <p class="lead">Refinado, Fabricación, Cocina y Alquimia funcionan igual: pulsas <b>Buscar</b> y el optimizador prueba miles de rutas (dónde comprar, dónde fabricar y dónde vender) con los precios de ahora, el bono de la ciudad y el bono del día. Haces clic en una y se abre en la calculadora.</p>
+      </header>
+
+      <div class="two">
+        <figure class="shot">
+          <a href="img/refinado-opt.webp" data-zoom><img src="img/refinado-opt.webp" loading="lazy" width="1440" height="900" alt="Optimizador de refinado con las 50 mejores rutas: qué refinar, ruta, compra máxima, unidades, inversión, beneficio y margen"></a>
+          <figcaption><b>1.</b> El optimizador de refinado prueba 2.793 rutas y enseña las mejores, con la compra máxima de cada material y la antigüedad de los precios.</figcaption>
+        </figure>
+        <figure class="shot">
+          <a href="img/refinado-calc.webp" data-zoom><img src="img/refinado-calc.webp" loading="lazy" width="1440" height="900" alt="Calculadora de refinado: Cuero T4 comprando en Thetford, refinando en Martlock y vendiendo en Caerleon, con beneficio neto, margen y materiales a comprar"></a>
+          <figcaption><b>2.</b> Un clic y la calculadora lo detalla: ingresos, tasas, retorno de recursos (36,7 % con el bonus de Martlock) y cuánto comprar de cada cosa.</figcaption>
+        </figure>
+      </div>
+
+      <div class="example">
+        <h3>Ejemplo</h3>
+        <p>Optimizador de refinado, servidor Europa, 2 de diciembre de 2026. La mejor ruta con 1.000.000 de plata era <b>Cuero T4</b>: compras la piel en Thetford, refinas en Martlock (bonus de ciudad +40 % para cuero) y vendes en Caerleon. Salían <b>3.040 cueros</b> con <b>716.842 de beneficio neto</b> (margen 71,7 %), ya descontadas la tasa de mercado y la de la estación.</p>
+        <p class="muted small">Los precios cambian a cada rato: es una foto de ese momento, no una promesa.</p>
+      </div>
+
+      <div class="three">
+        <figure class="shot">
+          <a href="img/fabricacion-opt.webp" data-zoom><img src="img/fabricacion-opt.webp" loading="lazy" width="1440" height="900" alt="Optimizador de fabricación con rutas hacia el Mercado Negro y el bono del día"></a>
+          <figcaption><b>Fabricación.</b> Armas, armaduras y secundarias, también para vender al Mercado Negro. Marca el bono del día cuando lo hay.</figcaption>
+        </figure>
+        <figure class="shot">
+          <a href="img/cocina-opt.webp" data-zoom><img src="img/cocina-opt.webp" loading="lazy" width="1440" height="900" alt="Optimizador de cocina con comidas, ingredientes, unidades y beneficio"></a>
+          <figcaption><b>Cocina y Alquimia.</b> Comidas, salsas de pescado y pociones, con el mismo optimizador y su calculadora.</figcaption>
+        </figure>
+        <figure class="shot" id="personaje">
+          <a href="img/especializaciones.webp" data-zoom><img src="img/especializaciones.webp" loading="lazy" width="1440" height="900" alt="Especializaciones de refinado por tier y foco por refinado con tu perfil"></a>
+          <figcaption><b>Especializaciones.</b> Pones tu nivel de cada rama y el foco de cada receta sale con él.</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- Plan -->
+  <section class="feature alt" id="plan">
+    <div class="wrap">
+      <header class="feature-head">
+        <p class="eyebrow">Plan</p>
+        <h2>Rutinas que se repiten cada día, como una cadena de montaje</h2>
+        <p class="lead">Una rutina es lo que haces una y otra vez: pones órdenes de compra, fabricas en otra ciudad y guardas o vendes. Albion Stats te dice qué rutinas dieron beneficio de verdad en el historial, a qué precio poner cada orden y qué hacer después con lo que fabricas.</p>
+      </header>
+
+      <ol class="steps">
+        <li>
+          <div class="step-text">
+            <h3>Sugerencias</h3>
+            <p>Las rutas que hoy dan beneficio con órdenes de compra, ordenadas por lo <b>seguro</b> que fue su beneficio en los últimos 30 días: cuántos días ganó y cuánto ganó como poco en 3 de cada 4 días. Una vuelta no fabrica más de lo que se vende de ese producto en los días que eliges.</p>
+            <p class="small muted">En la captura: Lingotes T6.1 comprando en Brecilien y refinando en Thetford dio beneficio <b>17 de 17 días</b>.</p>
+          </div>
+          <figure class="shot"><a href="img/plan-sugerencias.webp" data-zoom><img src="img/plan-sugerencias.webp" loading="lazy" width="1440" height="900" alt="Sugerencias de rutinas de refinado con beneficio hoy, días con beneficio y el de 3 de cada 4 días"></a></figure>
+        </li>
+        <li>
+          <div class="step-text">
+            <h3>Tu rutina, paso a paso</h3>
+            <p>Cada paso en tres cajas: <b>qué entra</b> (tu orden de compra y hasta cuánto puedes subirla sin perder), <b>qué haces</b> (recetas, ciudad y lo que te sale cada unidad) y <b>qué sale</b>.</p>
+            <p class="small muted">Tablones T4.1: orden de 10.040 maderas en Thetford a 103 (como mucho 141 para no perder), refinas en Fort Sterling y cada tablón te sale a 252.</p>
+          </div>
+          <figure class="shot"><a href="img/plan-rutinas.webp" data-zoom><img src="img/plan-rutinas.webp" loading="lazy" width="1440" height="900" alt="Tarjeta de la rutina Tablones T4.1: orden de compra, refinado y lo que se queda"></a></figure>
+        </li>
+        <li>
+          <div class="step-text">
+            <h3>+ Paso 2: qué hacer con lo que sale</h3>
+            <p>Al abrirlo, la app ya sabe qué se puede hacer con tu material (refinarlo a un tier más alto o fabricar con él) y lo ordena por historial. El paso 2 cuenta tus tablones <b>a lo que te costaron</b>, no a precio de mercado.</p>
+            <p class="small muted">Con los Tablones T4.1 salían 93 opciones. Añadiendo Tablones T5.1 como paso 2, la rutina entera dio beneficio 26 de 27 días.</p>
+          </div>
+          <figure class="shot"><a href="img/plan-paso2.webp" data-zoom><img src="img/plan-paso2.webp" loading="lazy" width="1440" height="900" alt="Opciones para el paso 2 con Tablones T4.1: refinado de tier superior y fabricación, con días con beneficio y ventas por día"></a></figure>
+        </li>
+        <li>
+          <div class="step-text">
+            <h3>La cadena, montada</h3>
+            <p>Pestañas por paso y una × para quitarlos. Cuando un paso fabrica objetos, es el último: después solo queda vender. En <b>Resumen</b> están el historial, las tablas y tus vueltas cerradas, con el beneficio real frente al previsto.</p>
+            <p class="small muted">Los tablones del paso 1 te salen a 252; comprarlos ahora costaría 309.</p>
+          </div>
+          <figure class="shot"><a href="img/plan-paso2-tarjeta.webp" data-zoom><img src="img/plan-paso2-tarjeta.webp" loading="lazy" width="1440" height="900" alt="Rutina con paso 1 y paso 2: los tablones del paso anterior a su coste real y el refinado a Tablones T5.1"></a></figure>
+        </li>
+        <li>
+          <div class="step-text">
+            <h3>Combinar rutinas</h3>
+            <p>Si una rutina te deja madera en una ciudad y otra lingotes en otra, <b>Combinar</b> te dice qué puedes fabricar juntándolos, con tus materiales a lo que te costaron, y cuánto ganas frente a vender esos materiales tal cual.</p>
+            <p class="small muted">Con 7.931 Tablones T4.1 y 347 Lingotes T6.1 de dos rutinas salían 422 cosas posibles.</p>
+          </div>
+          <figure class="shot"><a href="img/plan-combinar.webp" data-zoom><img src="img/plan-combinar.webp" loading="lazy" width="1440" height="900" alt="Combinar rutinas: qué fabricar con los tablones y lingotes que sobran de tus rutinas"></a></figure>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- Inicio -->
+  <section class="feature" id="inicio-app">
+    <div class="wrap two-text">
+      <div>
+        <p class="eyebrow">Inicio</p>
+        <h2>Te avisa cuando una rutina cambia</h2>
+        <p class="lead">La app abre en Inicio: tus rutinas, lo que ganarías ahora por vuelta, las vueltas en curso, el beneficio real de la semana y las oportunidades del momento.</p>
+        <p>Cada hora guarda una foto de cada rutina y la compara con la anterior. Si una mejora o empeora (al menos 10.000 de plata y un 10 %), deja de dar beneficio, vuelve a darlo o le falta un precio, sale un aviso.</p>
+      </div>
+      <figure class="shot"><a href="img/inicio.webp" data-zoom><img src="img/inicio.webp" loading="lazy" width="1440" height="900" alt="Inicio: tus rutinas, ganas ahora por vuelta, vueltas en curso, oportunidades y estado del cliente del juego"></a></figure>
+    </div>
+  </section>
+
+  <!-- Mercado -->
+  <section class="feature alt" id="mercado">
+    <div class="wrap">
+      <header class="feature-head">
+        <p class="eyebrow">Mercado</p>
+        <h2>Lo que vale cada cosa, en cada ciudad</h2>
+        <p class="lead">Precios de la API de la comunidad y, si tienes el cliente del juego abierto, lo que tú ves en el mercado del juego al momento: las órdenes con su cantidad y el historial.</p>
+      </header>
+      <div class="three">
+        <figure class="shot">
+          <a href="img/precios.webp" data-zoom><img src="img/precios.webp" loading="lazy" width="1440" height="900" alt="Precios por objeto: Tablas de pino T4 con valor estimado, ventas por día, venta más barata y compra más alta en cada mercado"></a>
+          <figcaption><b>Precios por objeto.</b> Valor estimado, ventas al día, la venta más barata y la compra más alta en cada mercado. De las Tablas de pino T4 se vendían 356.259 al día entre todos los mercados.</figcaption>
+        </figure>
+        <figure class="shot">
+          <a href="img/flipeo.webp" data-zoom><img src="img/flipeo.webp" loading="lazy" width="1440" height="900" alt="Flipeo: tarjetas con el flip de más ganancia, el de mejor margen y el que más se vende, y la tabla de todos"></a>
+          <figcaption><b>Flipeo.</b> Compras en una ciudad y vendes al momento al Mercado Negro. Arriba, el mejor de cada clase (más ganancia, mejor margen, el que más se vende, sin salir de Caerleon); avisa si cruzas zona roja.</figcaption>
+        </figure>
+        <figure class="shot">
+          <a href="img/oportunidades-panel.webp" data-zoom><img src="img/oportunidades-panel.webp" loading="lazy" width="545" height="762" alt="Panel de Oportunidades: fabricar o refinar con beneficio por unidad y qué mirar en el juego"></a>
+          <figcaption><b>Oportunidades.</b> Cada 5 minutos busca sola las diferencias de precio con más margen y te dice qué mirar en el juego si un precio es viejo.</figcaption>
+        </figure>
+      </div>
+      <div class="example">
+        <h3>Tab check</h3>
+        <p>Abres una pestaña de tu banco (o del gremio) en el juego y la app compara cada objeto con las órdenes de compra del Mercado Negro: qué te conviene vender al momento, cuánto ganas sobre el valor estimado y si la pestaña es fácil o difícil de vender.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Combate -->
+  <section class="feature" id="combate">
+    <div class="wrap two-text">
+      <div>
+        <p class="eyebrow">Combate</p>
+        <h2>Medidor de daño y fama por hora</h2>
+        <p class="lead">Mientras juegas, la app lee el combate del tráfico del juego.</p>
+        <ul class="ticks">
+          <li><b>Medidor de daño:</b> daño, DPS, curación y daño recibido tuyo y de tu party. Pulsas un jugador y ves su desglose por habilidad. Puedes contar solo el daño contra jugadores.</li>
+          <li><b>Fama por hora:</b> la fama que gana tu personaje, por hora y en los últimos 10 minutos, con premium y bonos incluidos.</li>
+        </ul>
+        <p class="small muted">Solo lee: no toca el juego ni manda nada a internet.</p>
+      </div>
+      <div class="note-card">
+        <p class="eyebrow">Qué enseña el medidor</p>
+        <ul class="cols">
+          <li>Daño</li><li>DPS</li><li>% del daño</li><li>Curación</li><li>HPS</li><li>Daño recibido</li>
+        </ul>
+        <p class="small muted">Por jugador de tu party, en el último combate o en toda la sesión, con su desglose por habilidad.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Cómo funciona -->
+  <section class="band" id="como-funciona">
+    <div class="wrap">
+      <h2 class="center">Cómo funciona</h2>
+      <div class="grid3">
+        <div class="how">
+          <span class="num">1</span>
+          <h3>Precios de la comunidad</h3>
+          <p>Los precios y el historial salen del <a href="https://www.albion-online-data.com/" rel="noopener">Albion Online Data Project</a>, la base de datos que llenan los propios jugadores. La app los pide sola y respeta su límite.</p>
+        </div>
+        <div class="how">
+          <span class="num">2</span>
+          <h3>Lo que ves en el juego</h3>
+          <p>Con el cliente de datos de ese proyecto (va incluido), lo que abres en el mercado del juego llega al momento: órdenes con su cantidad e historial. Así sabes si un precio sigue ahí.</p>
+        </div>
+        <div class="how">
+          <span class="num">3</span>
+          <h3>Todo en tu PC</h3>
+          <p>La app corre en tu ordenador y guarda tus rutinas y ajustes en él. No hay cuentas ni registro. Las recetas y los bonos de ciudad salen de los datos del propio juego.</p>
+        </div>
+      </div>
+
+      <h3 class="center sub">Qué la hace distinta</h3>
+      <ul class="diff">
+        <li><b>En español</b> de principio a fin.</li>
+        <li><b>Producción, plan, mercado y combate juntos</b>: lo que ves en el mercado del juego afecta al momento a tus cálculos.</li>
+        <li><b>Rutinas por pasos con coste real</b>: cuenta tus materiales a lo que te costaron y te dice hasta cuánto subir cada orden de compra.</li>
+        <li><b>Historial, no solo el precio de hoy</b>: cuántos días habría dado beneficio y cuánto como poco.</li>
+        <li><b>El bono del día y el de cada ciudad</b>, solos.</li>
+        <li><b>Nada inventado</b>: si falta un precio o un dato, lo dice en vez de suponerlo.</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Cómo conseguirla -->
+  <section class="feature" id="conseguirla">
+    <div class="wrap">
+      <div class="get">
+        <div>
+          <p class="eyebrow">Cómo conseguirla</p>
+          <h2>Un instalador a tu nombre</h2>
+          <p class="lead">Albion Stats no se descarga desde esta página. Cada instalador es personal: va a tu nombre y, una vez instalado, se actualiza solo.</p>
+          <p>Si te interesa, pídeselo a quien te ha pasado esta página.</p>
+        </div>
+        <div class="platforms">
+          <div class="platform">
+            <h3>Windows</h3>
+            <p>Instalador para Windows de 64 bits. Deja instalado el cliente de datos del juego y su conexión con la app; si te falta Npcap (lo necesita el cliente), lo descarga de su web oficial.</p>
+          </div>
+          <div class="platform">
+            <h3>Linux (Omarchy)</h3>
+            <p>Un solo archivo que se instala con tu usuario: la app, el cliente de datos y el lector del combate, con su icono en el buscador de aplicaciones.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Preguntas -->
+  <section class="band" id="preguntas">
+    <div class="wrap narrow">
+      <h2 class="center">Preguntas</h2>
+      <details>
+        <summary>¿Es una herramienta oficial de Albion Online?</summary>
+        <p>No. Albion Stats es un proyecto independiente, sin relación con Sandbox Interactive GmbH.</p>
+      </details>
+      <details>
+        <summary>¿Me garantiza beneficios?</summary>
+        <p>No. Calcula con los precios publicados y su historial, que cambian cada día, y otros jugadores compiten por las mismas órdenes. Por eso enseña cuántos días habría dado beneficio y cuánto como poco, y la antigüedad de cada precio.</p>
+      </details>
+      <details>
+        <summary>¿De dónde salen los precios?</summary>
+        <p>De la API del Albion Online Data Project y, si tienes el cliente de datos abierto, de lo que ves en el mercado del juego. Cada precio dice cuánto tiempo tiene.</p>
+      </details>
+      <details>
+        <summary>¿Qué servidores tiene?</summary>
+        <p>Europa, América y Asia. Se cambia arriba, en la cabecera.</p>
+      </details>
+      <details>
+        <summary>¿Necesito tener el juego abierto?</summary>
+        <p>No para calcular: los precios llegan de la API. El juego hace falta para el medidor de daño, la fama por hora, el Tab check y para que lleguen al momento las órdenes que ves en el mercado.</p>
+      </details>
+      <details>
+        <summary>¿Dónde se guardan mis rutinas?</summary>
+        <p>En tu ordenador. No hay cuenta ni servidor propio que guarde nada tuyo.</p>
+      </details>
+      <details>
+        <summary>¿En qué idioma está?</summary>
+        <p>En español: menús, ayudas y nombres de los objetos.</p>
+      </details>
+    </div>
+  </section>
+
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-in">
+    <div class="brand"><img src="icon.svg" alt="" width="24" height="24"><span>Albion Stats</span></div>
+    <p class="small muted">Albion Stats no está afiliada a Albion Online ni a Sandbox Interactive GmbH. Albion Online es una marca de Sandbox Interactive GmbH. Precios: <a href="https://www.albion-online-data.com/" rel="noopener">Albion Online Data Project</a>. Las capturas son de la app con datos reales del servidor Europa del 2 de diciembre de 2026.</p>
+  </div>
+</footer>
+
+<dialog class="zoom" id="zoom" aria-label="Captura ampliada">
+  <button type="button" class="zoom-x" aria-label="Cerrar">×</button>
+  <img alt="">
+</dialog>
+<script src="site.js" defer></script>
+</body>
+</html>
