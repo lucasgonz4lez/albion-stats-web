@@ -14,6 +14,7 @@ El usuario preguntó el 2026-12-02 cómo hacer que la web salga en Google al bus
 ## Lo que hace el usuario (cuenta de Google suya)
 1. [Google Search Console](https://search.google.com/search-console) → Añadir propiedad → **Prefijo de la URL**: `https://albion-stats.pages.dev/` (no «Dominio»: no tenemos el DNS de pages.dev).
 2. Verificar con **Etiqueta HTML** (o archivo HTML). El usuario pasa la etiqueta (`<meta name="google-site-verification" …>`); se pone en `index.html` y se publica. El código no es secreto (queda a la vista en la página), pero no hace falta guardarlo en ningún otro sitio. Hay que dejarlo puesto: si se quita, se pierde la verificación.
+   - **Hecho el 2026-12-02:** etiqueta puesta en `index.html` (debajo de `canonical`) y publicada. Falta que el usuario pulse «Verificar» y siga con el paso 3.
 3. En Search Console: Sitemaps → `sitemap.xml`; y en «Inspección de URLs», la portada → «Solicitar indexación».
 4. Opcional: [Bing Webmaster Tools](https://www.bing.com/webmasters) → importar desde Search Console (Bing también alimenta a DuckDuckGo y otros).
 
