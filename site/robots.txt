@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://albion-stats.pages.dev/sitemap.xml

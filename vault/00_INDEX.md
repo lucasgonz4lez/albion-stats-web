@@ -14,6 +14,7 @@ Lee esto antes de cambiar nada.
 | [[04-despliegue]] | Cloudflare Pages, cómo publicar y la copia del portátil (parada) |
 | [[05-competencia]] | Webs parecidas que se revisaron y qué se copió de ellas |
 | [[06-pendientes]] | Lo que falta o hay que decidir |
+| [[07-buscadores]] | Google: robots, sitemap, datos estructurados y Search Console |
 
 **Enlaces rápidos**
 - Código: `~/Work/albion-stats-web` (repo git local, sin remoto).

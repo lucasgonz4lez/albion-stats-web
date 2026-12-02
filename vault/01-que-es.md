@@ -14,6 +14,7 @@ Una sola página estática (HTML + CSS + un JS mínimo), en español neutro, con
   - `icon.svg`: el icono de la app.
   - `_headers`: cabeceras de seguridad y caché para Cloudflare Pages.
   - `404.html`: página de «no existe».
+  - `robots.txt`, `sitemap.xml`: para buscadores ([[07-buscadores]]).
 - `tools/publicar-pages.sh`: publica en Cloudflare Pages ([[04-despliegue]]).
 - `nginx.conf`, `docker-compose.yml`: la copia del portátil, ahora parada ([[04-despliegue]]).
 - `tools/capturas/`: scripts para rehacer las capturas ([[03-capturas]]).
