@@ -12,13 +12,16 @@ Una sola página estática (HTML + CSS + un JS mínimo), en español neutro, con
   - `img/`: capturas en WebP y `compartir.jpg` (1200×630, para redes sociales).
   - `fonts/manrope-latin.woff2`: Manrope (licencia OFL), servida desde la propia web para no mandar a los visitantes a Google Fonts.
   - `icon.svg`: el icono de la app.
-- `nginx.conf`, `docker-compose.yml`: el despliegue ([[04-despliegue]]).
+  - `_headers`: cabeceras de seguridad y caché para Cloudflare Pages.
+  - `404.html`: página de «no existe».
+- `tools/publicar-pages.sh`: publica en Cloudflare Pages ([[04-despliegue]]).
+- `nginx.conf`, `docker-compose.yml`: la copia del portátil, ahora parada ([[04-despliegue]]).
 - `tools/capturas/`: scripts para rehacer las capturas ([[03-capturas]]).
 - `vault/`: esta documentación. No se despliega.
 
 ## Reglas
 - **Nada inventado.** Las mismas reglas que la app: cada número de la página sale de una captura real (servidor Europa, 2026-12-02) y lo dice. No se afirma nada de la app que no esté en su documentación; lo que en la app está «sin comprobar» no se anuncia (por ejemplo, la detección de compras y ventas del Flipeo, o «fórmulas comprobadas» de fabricación y alquimia).
 - **Sin datos personales.** Ni el nombre, ni el correo, ni el usuario de GitHub del dueño. Los nombres de jugadores salen difuminados en cualquier captura de combate.
-- **Sin terceros.** Ni fuentes, ni analítica, ni scripts de fuera. La CSP de `nginx.conf` lo impone (`default-src 'self'`).
+- **Sin terceros.** Ni fuentes, ni analítica, ni scripts de fuera. La CSP de `_headers` (y de `nginx.conf`) lo impone (`default-src 'self'`).
 - **No se reparte la app desde aquí.** Cada instalador es personal (sección 30 de la app, `tools/instaladores.py`). La página no lleva enlaces de descarga ni precio.
 - Si cambia la app (una sección nueva, otra que se quita), actualiza la página y [[02-contenido]].

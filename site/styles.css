@@ -164,3 +164,4 @@ details p { margin: 10px 0 4px; color: var(--muted); }
 .zoom-x { position: fixed; top: 14px; right: 18px; width: 40px; height: 40px; border-radius: 50%; border: 1px solid var(--line-strong); background: var(--surface); color: var(--text); font-size: 24px; line-height: 1; cursor: pointer; }
 
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .tile, .btn { transition: none; } .hero-shot a { transform: none; } }
+.err-icon { margin: 0 auto 20px; }

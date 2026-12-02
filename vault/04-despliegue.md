@@ -2,53 +2,38 @@
 
 > Índice: [[00_INDEX]].
 
-Corre en el **portátil omarchy-2** (el mismo del bot de Discord), en `~/albion-stats-web`, con su propio `docker compose` (proyecto `albion-stats-web`, red propia). No toca nada del bot.
+## Ahora: Cloudflare Pages → https://albion-stats.pages.dev
+Desde el 2026-12-02 la web está en **Cloudflare Pages**, proyecto `albion-stats`, en la cuenta de Cloudflare del usuario. Dirección fija, HTTPS y siempre en línea (no depende del portátil). Gratis.
 
-- IP dinámica, ahora `192.168.1.150`; se encuentra con `avahi-resolve -4 -n omarchy-2.local`. SSH con clave.
-- Disco cifrado: si el portátil se reinicia, pide la contraseña en pantalla y hasta entonces no hay web (ni bot).
-- Docker arranca solo y los contenedores tienen `restart: unless-stopped`.
+Por qué (el usuario eligió entre opciones, 2026-12-02): quería `albionstats.com`, que ya es de otra persona (registrado hasta 2027-01-25). `albion-stats.com` estaba libre, pero un .com se paga, y preguntó si había algo sin comprar. Se le ofrecieron Pages (`albion-stats.pages.dev`), seguir en el portátil con el túnel rápido (URL que cambia) o DuckDNS con el router (seguramente imposible: la conexión de casa sale por la red interna de la operadora, 10.249.0.1). Eligió Pages.
 
-## Contenedores
-- `albion-stats-web`: `nginx:1.30.8-alpine` (versión fija), sistema de archivos de solo lectura, `./site` montado solo lectura y `nginx.conf` como `default.conf`. Escucha en `127.0.0.1:8095` del portátil, solo para probar desde allí (`curl http://127.0.0.1:8095/`).
-  - Cabeceras: CSP `default-src 'self'` (nada de terceros), `X-Frame-Options DENY`, `nosniff`, `Referrer-Policy`, `Permissions-Policy`. HTML con `no-cache`; imágenes y fuente 7 días.
-- `albion-stats-web-tunnel`: `cloudflare/cloudflared:2025.1.0` (la misma imagen que el túnel del bot), túnel rápido a `http://web:80`.
-
-## URL pública
-Túnel rápido de Cloudflare (trycloudflare.com), como el del bot: sin cuenta, sin dominio y sin abrir puertos del router. **La URL cambia cada vez que se reinicia el contenedor del túnel** (o el portátil). Para verla:
-
-```bash
-ssh 192.168.1.150 'docker logs albion-stats-web-tunnel 2>&1 | grep -o "https://[a-z0-9-]*\.trycloudflare\.com" | tail -1'
-```
-
-Primera URL (2026-12-02): `https://journalist-gardens-wants-friday.trycloudflare.com`. Recién creada, el DNS de este PC tardó en resolverla (lo hacía bien el de Cloudflare, 1.1.1.1).
-
-## Dominio fijo: albion-stats.com
-El usuario lo eligió el 2026-12-02 (albionstats.com ya era de otra persona, registrado hasta 2027-01-25). Lo compra y lo da de alta él (pago y cuenta a su nombre). Pasos:
-
-1. **El usuario:** compra `albion-stats.com` y lo añade a una cuenta gratuita de Cloudflare (si lo compra en Cloudflare, ya está).
-2. **El usuario:** en Cloudflare Zero Trust → Networks → Tunnels, crea un túnel (tipo Cloudflared) y le añade dos nombres públicos: `albion-stats.com` y `www.albion-stats.com`, los dos con servicio `HTTP` y URL `web:80` (el nombre del contenedor dentro de su red de Docker).
-3. **El usuario:** guarda el token del túnel en `~/.config/albion-stats/tunel-web` (sirve pegar la orden entera que enseña Cloudflare; el script saca el token).
-4. `bash tools/activar-dominio.sh`: manda el token al `.env` del portátil (600, sin enseñarlo), copia `docker-compose.dominio.yml` como `docker-compose.override.yml` (el túnel pasa a `tunnel run` con el token) y recrea solo el túnel. Comprueba las dos direcciones.
-5. Después: `og:image` con la dirección completa (`https://albion-stats.com/img/compartir.jpg`) y quitar de aquí lo del túnel rápido.
-
-El `.env` y el `docker-compose.override.yml` solo existen en el portátil: el `rsync` de abajo los excluye para no borrarlos.
-
-## Actualizar la web
+### Publicar cambios
 ```bash
 cd ~/Work/albion-stats-web
-rsync -a --delete --exclude .git --exclude vault --exclude .obsidian --exclude tools \
-  --exclude .env --exclude docker-compose.override.yml ./ 192.168.1.150:albion-stats-web/
-# Solo si cambian docker-compose.yml o nginx.conf:
+bash tools/publicar-pages.sh
+```
+- Sube `site/` entera con wrangler (versión fija 4.170.0, por `npx`). Usa la sesión de Cloudflare de este PC (`~/.config/.wrangler`); si caduca, el usuario vuelve a ejecutar `npx wrangler@4 login` (abre el navegador).
+- Cada publicación tiene además su propia dirección (`https://<id>.albion-stats.pages.dev`); la de producción es `albion-stats.pages.dev`.
+- El proyecto se creó con `wrangler pages project create albion-stats --production-branch main --force`. **Ojo:** wrangler 4.170 intenta convertir los proyectos nuevos de Pages en un Worker (dirección `…workers.dev`, con el subdominio de la cuenta) y fallaba; `--force` solo hizo falta al crearlo. No lo pongas en `pages deploy`.
+
+### Cabeceras y errores
+- `site/_headers`: las mismas cabeceras que `nginx.conf` (CSP `default-src 'self'`, `X-Frame-Options DENY`, `nosniff`, `Referrer-Policy`, `Permissions-Policy`) y 7 días de caché para `img/` y `fonts/`. Pages no sirve ese archivo.
+- `site/404.html`: sin él, Pages devolvía la portada para cualquier dirección.
+- `og:image`, `og:url` y `canonical` con la dirección completa de Pages. Si un día cambia la dirección (dominio propio), cámbialas en `index.html`.
+
+### Dominio propio (si algún día se compra)
+`albion-stats.com` estaba libre el 2026-12-02. Si el usuario lo compra (en Cloudflare es lo más sencillo): Pages → proyecto `albion-stats` → Custom domains → añadir `albion-stats.com` y `www.albion-stats.com`. Luego cambiar `og:image`, `og:url` y `canonical`.
+
+## Antes: el portátil (parado)
+Del 2026-12-02 a las 16:52 hasta el paso a Pages (unas horas) estuvo en el portátil omarchy-2, en `~/albion-stats-web`, con `docker compose` propio. **Está parado** (`docker compose down`), pero los archivos siguen allí por si se quiere volver.
+
+- `albion-stats-web`: `nginx:1.30.8-alpine`, solo lectura, `./site` y `nginx.conf` montados; `127.0.0.1:8095` del portátil.
+- `albion-stats-web-tunnel`: `cloudflare/cloudflared:2025.1.0`, túnel rápido a `http://web:80`. La URL (`…trycloudflare.com`) cambia en cada reinicio: `docker logs albion-stats-web-tunnel 2>&1 | grep -o "https://[a-z0-9-]*\.trycloudflare\.com" | tail -1`.
+
+Volver a levantarla:
+```bash
+cd ~/Work/albion-stats-web
+rsync -a --delete --exclude .git --exclude vault --exclude .obsidian --exclude tools ./ 192.168.1.150:albion-stats-web/
 ssh 192.168.1.150 'cd ~/albion-stats-web && docker compose up -d'
 ```
-Cambiar archivos de `site/` no necesita reiniciar nada (nginx los lee del volumen). Reiniciar el túnel cambia la URL: evítalo.
-
-## Comprobar
-```bash
-ssh 192.168.1.150 'docker ps --format "{{.Names}}\t{{.Status}}" | grep albion-stats-web; curl -s -o /dev/null -w "%{http_code}\n" http://127.0.0.1:8095/'
-```
-
-## Quitarla
-```bash
-ssh 192.168.1.150 'cd ~/albion-stats-web && docker compose down'
-```
+El portátil: IP dinámica (`avahi-resolve -4 -n omarchy-2.local`), SSH con clave, disco cifrado (al reiniciar pide la contraseña en pantalla). Ahí corre también el bot de Discord, con su propio compose: no se toca.
