@@ -5,6 +5,8 @@ export default async (ev, shot, sleep, go) => {
   const view = async (root, v) => { await ev(`[...document.querySelectorAll('[data-view="${v}"]')].find(b => b.offsetParent)?.click()`); await sleep(1200); };
   const waitFor = async (expr, ms = 60000) => { const t = Date.now(); while (Date.now() - t < ms) { if (await ev(expr)) return true; await sleep(1000); } return false; };
   await go('http://localhost:8765/index.html');
+  // Sin datos del juego del usuario: se corta la conexión con su medidor y se vacían órdenes y cofres (2026-12-03)
+  await sleep(3000); await ev(`dpsSource && dpsSource.close(); ord = ORD_EMPTY(); ordPages = null; ordSave()`);
   await sleep(6000);
   await ev(`document.head.insertAdjacentHTML('beforeend', ${JSON.stringify(BLUR)})`);
 

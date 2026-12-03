@@ -11,6 +11,7 @@ Se sacaron el 2026-12-02 con Chromium sin ventana (headless) sobre la app real s
 - `3-plan.mjs`: Sugerencias solo de refinado, añade la primera de Tablones y la primera de Lingotes, Rutinas con «Buscar», «+ Paso 2» (sugerencias automáticas), añade la primera y enseña la tarjeta del paso 2, Combinar e Inicio.
 - `4-combinar.mjs`: Combinar otra vez, sin «Solo lo que junta materiales de varias rutinas» (con el filtro no salía nada con esas dos rutinas).
 - `5-combinar-almacen.mjs` (2026-12-03): cierra la conexión con el medidor y vacía órdenes y cofres (para no sacar datos del juego del usuario), apunta a mano 8.000 Tablones T4.1 (`T4_PLANKS_LEVEL1@1`) en Fort Sterling y 350 Lingotes T6.1 en Thetford, busca en Combinar sin el filtro y abre el detalle de la primera opción. Se convirtió con `magick … -quality 82 -define webp:method=6`.
+- `6-almacen-ordenes.mjs` (2026-12-03): **datos de ejemplo**. Corta el medidor del usuario y mete con `dpsSource.onmessage` cofres (banco de Martlock con 2 pestañas, banco de Fort Sterling, una isla de «Ejemplo»), inventario y tres listas de órdenes en Martlock (5.000 maderas de las que se compran 3.000, un arco vendido, una orden de mena cancelada) más lo reclamado. Precios de la API de ese momento. Saca `almacenamiento` y `ordenes`. Si la API corta (`Throttled`), esperar: no lanzarlo a la vez que otros guiones.
 - `convertir.sh <carpeta shots>`: pasa los PNG a WebP en `site/img/`, recorta el panel de Oportunidades y hace `compartir.jpg`.
 - `web-vistas.mjs`: vistas de la propia web para revisarla.
 
