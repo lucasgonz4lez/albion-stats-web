@@ -8,7 +8,7 @@ Orden de las secciones (anclas entre paréntesis):
 2. **Portada**: titular «Gana plata en Albion con datos, no a ojo», resumen, píldoras (Windows y Linux · Europa, América y Asia · Se actualiza sola · Sin cuentas) y la captura de Plan › Rutinas.
 3. **Todo en un sitio**: seis tarjetas (Inicio, Producción, Plan, Mercado, Combate, Personaje) que llevan a su sección.
 4. **Producción** (`#produccion`): optimizador de refinado → calculadora, con un recuadro «Ejemplo» (Cuero T4 Thetford → Martlock → Caerleon, 716.842 de beneficio con 1.000.000), y capturas de Fabricación, Cocina y Especializaciones (`#personaje`).
-5. **Plan** (`#plan`): cinco pasos con captura cada uno: Sugerencias, la rutina por pasos, «+ Paso 2», la cadena montada y Combinar.
+5. **Plan** (`#plan`): cinco pasos con captura cada uno (Sugerencias, la rutina por pasos, «+ Paso 2», la cadena montada y «Combinar lo que tienes») y un recuadro sin captura, «Tus órdenes y tus cofres, solos» (Órdenes y Almacenamiento de la 3.3.0/3.4.0). No lleva captura porque haría falta el juego y serían datos del usuario.
 6. **Inicio** (`#inicio-app`): resumen y avisos cada hora.
 7. **Mercado** (`#mercado`): Precios por objeto, Flipeo, Oportunidades y un recuadro de Tab check (sin captura: hace falta abrir el banco en el juego).
 8. **Combate** (`#combate`): medidor de daño y fama por hora, **sin captura** (ver [[06-pendientes]]).
@@ -28,7 +28,14 @@ Orden de las secciones (anclas entre paréntesis):
 - Refinado: 2.793 rutas probadas; Cuero T4, 3.040 uds, 716.842 de beneficio, margen 71,7 %, retorno 36,7 % (bonus de Martlock +40 % para cuero).
 - Plan: Tablones T4.1, orden de 10.040 maderas en Thetford a 103 (máx. 141), cada tablón a 252 (valen 323); 93 opciones para el paso 2; con Tablones T5.1 la rutina dio beneficio 26 de 27 días; comprar los tablones ahora costaría 309.
 - Sugerencias: Lingotes T6.1 (Brecilien → Thetford) 17 de 17 días.
-- Combinar: 7.931 Tablones T4.1 + 347 Lingotes T6.1 → 422 cosas posibles.
+- Combinar (captura del 2026-12-03, `5-combinar-almacen.mjs`): 8.000 Tablones T4.1 en Fort Sterling y 350 Lingotes T6.1 en Thetford apuntados a mano → 422 cosas posibles; la mejor, Arco de guerra T4.1 en Lymhurst, +39.777, beneficio 26 de 26 días.
 - Precios: Tablas de pino T4, 356.259 vendidas al día entre todos los mercados.
 
 Si se rehacen las capturas, hay que cambiar estos números en `index.html`, `en/index.html` y `pt/index.html` (pies de foto, recuadros y pasos; cada idioma con su formato de números, [[08-idiomas]]) y la fecha del pie.
+
+## Actualización del 2026-12-03 (app 3.4.0)
+El usuario: «actualiza la página».
+- **Plan:** la tarjeta de «Todo en un sitio» nombra tus órdenes, tus cofres y Combinar. El paso 5 pasa a «Combinar lo que tienes», con captura nueva (lista con lo que ganas y detalle abierto). Después de los pasos va el recuadro «Tus órdenes y tus cofres, solos».
+- **Cómo funciona:** el juego también hace falta para tus órdenes y tus cofres.
+- **Pie:** capturas del 2 y 3 de diciembre.
+- **No se anuncia lo que en la app está sin comprobar:** el foco puesto solo desde el juego y las órdenes vistas en la lista del mercado de un objeto.
