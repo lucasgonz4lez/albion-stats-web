@@ -27,19 +27,7 @@ export default async (ev, shot, sleep, go) => {
   await nav('routines'); await ev(`document.querySelector('[data-plrun]').click()`);
   await sleep(30000); await top();
   await shot('shots/plan-rutinas');
-  // + Paso 2 de la primera rutina: sugerencias automáticas con lo que sale
-  if (await ev(`!!document.querySelector('[data-plex^="next:"]')`)) {
-    await ev(`document.querySelector('[data-plex^="next:"]').click()`);
-    await waitFor(`document.querySelectorAll('[data-plexadd]').length > 0`, 120000); await sleep(2000);
-    await ev(`document.querySelector('[data-plexadd]').closest('section, .pl-ex, .card, div').scrollIntoView({block: 'start'})`); await sleep(500);
-    await ev(`window.scrollBy(0, -140)`); await sleep(500);
-    await shot('shots/plan-paso2');
-    // Añade la primera opción como paso 2 y enseña la tarjeta de ese paso
-    await ev(`document.querySelector('[data-plexadd]').click()`); await sleep(20000);
-    await ev(`document.querySelector('[data-plstep="2"]')?.click()`); await sleep(2500);
-    await ev(`document.querySelector('[data-plstep="2"]')?.scrollIntoView({block: 'center'})`); await ev(`window.scrollBy(0, 180)`); await sleep(800);
-    await shot('shots/plan-paso2-tarjeta');
-  }
+  // «+ Paso 2» y la cadena por pasos se quitaron de la app el 2026-12-03; Combinar se saca con 5-combinar-almacen.mjs
   console.log('plan:', await ev(`JSON.stringify({ex: document.querySelectorAll('[data-plexadd]').length, steps: [...document.querySelectorAll('[data-plstep]')].map(b => b.innerText.replace(/\\n/g,' ')).slice(0,6)})`));
 
   // Combinar
