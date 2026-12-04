@@ -1,3 +1,4 @@
 .obsidian/workspace*.json
 .env
 docker-compose.override.yml
+.wrangler/
