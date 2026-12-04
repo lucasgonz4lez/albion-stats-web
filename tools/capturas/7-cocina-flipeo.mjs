@@ -5,7 +5,7 @@ export default async (ev, shot, sleep, go) => {
   const icons = async () => { await ev(`document.querySelectorAll('img').forEach(i => { i.loading = 'eager'; })`); for (let k = 0; k < 20; k++) { if (await ev(`[...document.querySelectorAll('img')].filter(i => i.offsetParent && !i.complete).length === 0`)) break; await sleep(1000); } await sleep(1000); };
   const top = () => ev(`window.scrollTo(0,0)`);
   await go('http://localhost:8765/index.html');
-  await sleep(3000); await ev(`dpsSource && dpsSource.close(); ord = ORD_EMPTY(); ordPages = null; ordSave()`); await sleep(5000);
+  await sleep(3000); await ev(`dpsSource && dpsSource.close(); localStorage.removeItem(ORD_KEY); ord = ORD_EMPTY(); ordPages = null; ordSave()`); await sleep(5000);
   await nav('food'); await view('opt'); await ev(`document.getElementById('foRun')?.click()`); await sleep(20000); await top();
   await icons(); await Promise.race([shot('shots/cocina-opt'), sleep(30000)]);
   console.log('cocina:', await ev(`document.querySelector('#foStatus, .opt-status')?.innerText || ''`));

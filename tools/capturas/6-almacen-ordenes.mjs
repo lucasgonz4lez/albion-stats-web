@@ -7,7 +7,7 @@ export default async (ev, shot, sleep, go) => {
   const icons = async () => { await ev(`document.querySelectorAll('img').forEach(i => { i.loading = 'eager'; })`); for (let k = 0; k < 15; k++) { if (await ev(`[...document.querySelectorAll('img')].filter(i => i.offsetParent && !i.complete).length === 0`)) break; await sleep(1000); } await sleep(800); };
   const nav = async cat => { await ev(`document.querySelector('.side-item[data-cat="${cat}"]').click()`); await sleep(1500); };
   await go('http://localhost:8765/index.html'); await sleep(3000);
-  await ev(`dpsSource && dpsSource.close(); ord = ORD_EMPTY(); ordPages = null; ordSave()`);
+  await ev(`dpsSource && dpsSource.close(); localStorage.removeItem(ORD_KEY); ord = ORD_EMPTY(); ordPages = null; ordSave()`);
   await ev(`tbIndex()`); await sleep(4000);
   const r = await ev(`(async () => {
     const ids = ['T4_PLANKS_LEVEL1@1', 'T5_METALBAR', 'T6_LEATHER', 'T4_WOOD_LEVEL1@1', 'T6_2H_BOW', 'T5_BAG', 'T6_ARMOR_PLATE_SET1', 'T5_HEAD_LEATHER_SET2',

@@ -4,7 +4,7 @@ export default async (ev, shot, sleep, go) => {
   const nav = async cat => { await ev(`document.querySelector('.side-item[data-cat="${cat}"]').click()`); await sleep(1500); };
   const waitFor = async (expr, ms = 60000) => { const t = Date.now(); while (Date.now() - t < ms) { if (await ev(expr)) return true; await sleep(1000); } return false; };
   await go('http://localhost:8765/index.html'); await sleep(5000);
-  await ev(`dpsSource && dpsSource.close(); ord = ORD_EMPTY(); ordPages = null; ordSave()`);
+  await ev(`dpsSource && dpsSource.close(); localStorage.removeItem(ORD_KEY); ord = ORD_EMPTY(); ordPages = null; ordSave()`);
   await ev(`(() => {
     plan.store = [{ key: 'a', id: 'T4_PLANKS_LEVEL1@1', qty: 8000, city: 'Fort Sterling', cost: 0 }, { key: 'b', id: 'T6_METALBAR_LEVEL1@1', qty: 350, city: 'Thetford', cost: 0 }];
     plSave();

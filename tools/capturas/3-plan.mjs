@@ -5,7 +5,7 @@ export default async (ev, shot, sleep, go) => {
   const top = () => ev(`window.scrollTo(0,0)`);
   await go('http://localhost:8765/index.html');
   // Sin datos del juego del usuario: se corta la conexión con su medidor y se vacían órdenes y cofres (2026-12-03)
-  await sleep(3000); await ev(`dpsSource && dpsSource.close(); ord = ORD_EMPTY(); ordPages = null; ordSave()`);
+  await sleep(3000); await ev(`dpsSource && dpsSource.close(); localStorage.removeItem(ORD_KEY); ord = ORD_EMPTY(); ordPages = null; ordSave()`);
   await sleep(5000);
 
   // Sugerencias: solo refinado
