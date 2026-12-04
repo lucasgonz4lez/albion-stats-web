@@ -18,7 +18,7 @@ Lee esto antes de cambiar nada.
 | [[08-idiomas]] | Español, inglés y portugués: cómo se elige el idioma y cómo mantener las tres |
 
 **Enlaces rápidos**
-- Código: `~/Work/albion-stats-web` (repo git local, sin remoto).
+- Código: `~/Work/albion-stats-web`, con copia **pública** en GitHub `lucasgonz4lez/albion-stats-web` desde el 2026-12-04 (rama `master`; tras cada commit, `git push`). Historial reescrito ese día con la dirección privada de GitHub y sin `.wrangler/` (copia del viejo en `~/Work/.archivo/albion-stats-web-antes-email-2026-12-04.bundle`).
 - **URL pública: https://albion-stats.pages.dev** (Cloudflare Pages; publicar con `bash tools/publicar-pages.sh`, [[04-despliegue]]).
 - En el portátil (`~/albion-stats-web`) estuvo al principio con Docker; ahora está parada.
 - La app: `~/Work/albion-calculator` (su vault enlaza aquí en la sección 31).
